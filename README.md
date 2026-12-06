@@ -1,4 +1,4 @@
-Python Quiz Exam System
+# Python Quiz Exam System
 
 A console-based Python application that allows students to take multiple-choice quizzes, calculate scores, and track their examination performance.
 
