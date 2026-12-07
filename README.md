@@ -2,7 +2,7 @@
 
 A console-based Python application that allows students to take multiple-choice quizzes, calculate scores, and track their examination performance.
 
-Features
+# Features
 
 - Student Registration: Enter student name before starting an exam.
 - Multiple Choice Questions: Answer Python-related MCQs.
