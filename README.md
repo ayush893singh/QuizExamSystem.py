@@ -14,7 +14,7 @@ A console-based Python application that allows students to take multiple-choice 
 - Exam History: Store and view previous examination results.
 - Leaderboard: Display top student scores.
 
-Technologies Used
+# Technologies Used
 
 - Python 3
 - SQLite3
