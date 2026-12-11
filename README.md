@@ -35,7 +35,7 @@ python-quiz-exam-system/
 ├── quiz_results.db
 └── README.md
 
-How to Run
+# How to Run
 
 Step 1: Clone the repository.
 
