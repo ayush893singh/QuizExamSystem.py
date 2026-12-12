@@ -64,7 +64,7 @@ Choose option:
 
 Exam Result
 
-After completing the examination, the application displays:
+# After completing the examination, the application displays:
 
 - Student Name
 - Total Marks
