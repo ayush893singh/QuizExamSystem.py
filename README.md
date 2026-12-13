@@ -72,7 +72,7 @@ Exam Result
 - Percentage
 - Pass/Fail Status
 
-Database
+# Database
 
 The application uses SQLite3 to store examination results permanently.
 
