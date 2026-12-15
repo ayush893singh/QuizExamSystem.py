@@ -90,7 +90,7 @@ This project helps beginners understand:
 - SQLite database operations
 - CRUD and result management
 
-Future Improvements
+# Future Improvements
 
 - Add more quiz categories.
 - Add difficulty levels.
