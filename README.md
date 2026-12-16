@@ -99,7 +99,7 @@ This project helps beginners understand:
 - Add student login and registration.
 - Add a continuously updating exam timer.
 
-Author
+# Author
 
 Ayush Singh
 
