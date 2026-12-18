@@ -102,7 +102,6 @@ This project helps beginners understand:
 # Author
 
 Ayush Singh
-
 GitHub: "ayush893singh" (https://github.com/ayush893singh)
 
 # Licens
