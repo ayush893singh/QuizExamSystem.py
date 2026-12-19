@@ -30,10 +30,6 @@ A console-based Python application that allows students to take multiple-choice 
 # Project Structure
 
 python-quiz-exam-system/
-│
-├── QuizExamSystem.py
-├── quiz_results.db
-└── README.md
 
 # How to Run
 
