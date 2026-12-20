@@ -27,10 +27,6 @@ A console-based Python application that allows students to take multiple-choice 
 - Python 3.x
 - No external libraries required.
 
-# Project Structure
-
-python-quiz-exam-system/
-
 # How to Run
 
 Step 1: Clone the repository.
