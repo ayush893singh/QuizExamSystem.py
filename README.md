@@ -89,8 +89,7 @@ This project helps beginners understand:
 - Add negative marking.
 - Add a graphical user interface.
 - Add student login and registration.
-- Add a continuously updating exam timer.
-
+  
 # Author
 
 Ayush Singh
