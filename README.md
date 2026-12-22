@@ -88,7 +88,6 @@ This project helps beginners understand:
 - Add difficulty levels.
 - Add negative marking.
 - Add a graphical user interface.
-- Add student login and registration.
   
 # Author
 
