@@ -87,7 +87,6 @@ This project helps beginners understand:
 - Add more quiz categories.
 - Add difficulty levels.
 - Add negative marking.
-- Add a graphical user interface.
   
 # Author
 
