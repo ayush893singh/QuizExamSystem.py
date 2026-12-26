@@ -84,8 +84,6 @@ This project helps beginners understand:
 
 # Future Improvements
 
-- Add more quiz categories.
-  
 # Author
 
 Ayush Singh
