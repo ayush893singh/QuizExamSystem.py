@@ -82,8 +82,6 @@ This project helps beginners understand:
 - SQLite database operations
 - CRUD and result management
 
-# Future Improvements
-
 # Author
 
 Ayush Singh
