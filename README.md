@@ -2,6 +2,10 @@
 
 A console-based Python application that allows students to take multiple-choice quizzes, calculate scores, and track their examination performance.
 
+# Licens
+
+This project is open-source and available for educational purposes.
+
 # Features
 
 - Student Registration: Enter student name before starting an exam.
