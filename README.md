@@ -29,7 +29,6 @@ This project is open-source and available for educational purposes.
 # Requirements
 
 - Python 3.x
-- No external libraries required.
 
 # How to Run
 
