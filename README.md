@@ -89,7 +89,3 @@ This project helps beginners understand:
 
 Ayush Singh
 GitHub: "ayush893singh" (https://github.com/ayush893singh)
-
-# Licens
-
-This project is open-source and available for educational purposes.
