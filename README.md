@@ -69,10 +69,6 @@ The application uses SQLite3 to store examination results permanently.
 
 The database file "quiz_results.db" is automatically created when the application runs for the first time.
 
-# Learning Objectives
-
-This project helps beginners understand:
-
 # Author
 
 Ayush Singh
