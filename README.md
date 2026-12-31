@@ -26,10 +26,6 @@ This project is open-source and available for educational purposes.
 - Time Module
 - Datetime Module
 
-# Requirements
-
-- Python 3.x
-
 # How to Run
 
 Step 1: Clone the repository.
@@ -82,9 +78,7 @@ This project helps beginners understand:
 - Lists and dictionaries
 - Random question selection
 - Time-based programming
-- SQLite database operations
-- CRUD and result management
-
+- SQLite datab
 # Author
 
 Ayush Singh
