@@ -73,12 +73,6 @@ The database file "quiz_results.db" is automatically created when the applicatio
 
 This project helps beginners understand:
 
-- Python functions and modules
-- Conditional statements and loops
-- Lists and dictionaries
-- Random question selection
-- Time-based programming
-- SQLite datab
 # Author
 
 Ayush Singh
